@@ -31,18 +31,10 @@ I apply an **AI-First** mindset to software development, integrating **AI agents
 
 ---
 
-## 📊 GitHub Stats
-
-![Lucas Barros's GitHub stats](https://github-readme-stats.vercel.app/api?username=LucasVoyager&show_icons=true&theme=dark)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LucasVoyager&layout=compact&theme=dark)
-
----
-
 ## 📫 Get in Touch
 
 Always open to connecting with fellow engineers, talking about software architecture, AI-assisted development, or collaborating on interesting projects.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasbarrosds/)
+(https://www.linkedin.com/in/lucasbarrosds/)
 
 ```
